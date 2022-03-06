@@ -1,6 +1,13 @@
 # 9447H VEX VRC 2020-2021 Tipping Point Robotics code
 
-Just dm me on discord if you got questions John‽#8833
+ 
+<details>
+  <summary>Just dm me on discord if you got questions.</summary>
+  
+John‽#8833!
+  
+</details>
+
 
 ## Alliances ## 
 - Apex Alliance
